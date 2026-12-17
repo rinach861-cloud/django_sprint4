@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Чертеж",
+    "text": "Чертеж в автокаде",
+    "pub_date": "2025-12-25 00:03:00",
+    "category_id": 2,
+    "location_id": 1,
+    "image": "posts_images/2025-11-22_19-15-03.png"
+  },
+  {
+    "title": "Чертеж 2",
+    "text": "Готовый чертеж",
+    "pub_date": "2025-12-30 00:15:00",
+    "category_id": 1,
+    "location_id": 2,
+    "image": "posts_images/2025-11-22_19-11-25_AZLFgmC.png"
+  },
+  {
+    "title": "Чертеж 3",
+    "text": "Итоговый чертеж",
+    "pub_date": "2025-12-16 00:05:00",
+    "category_id": 3,
+    "location_id": 2,
+    "image": "posts_images/2025-11-28_20-59-11.png"
+  }
+]
